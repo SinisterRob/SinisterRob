@@ -7,4 +7,8 @@ Property & casualty actuary in Chicago, IL. Senior Actuarial Consultant at Edgew
 - **Simulation & Layering** — Frequency–severity modeling and deterministic Rust Monte Carlo engines for Auto/GL Increased Limit Factors and multi-layer excess structures.
 - **Open-Source Actuarial Computing** — Pure-Rust + WebAssembly numeric kernels for retrospective reserving & reserve risk ([`reserving-kernels`](https://github.com/SinisterRob/reserving-kernels)) and prospective ratemaking, reinsurance layering, & underwriting risk ([`pricing-kernels`](https://github.com/SinisterRob/pricing-kernels)).
 
-[Portfolio & Excess Layer ILF Lab](https://sinisterrob.github.io) · [`reserving-kernels`](https://github.com/SinisterRob/reserving-kernels) · [`pricing-kernels`](https://github.com/SinisterRob/pricing-kernels) · [LinkedIn](https://www.linkedin.com/in/robert-jurgens-fcas-352017143/)
+**Interactive WebAssembly Simulators**
+- [Excess Layer & Increased Limits Factor (ILF) Simulator](https://sinisterrob.github.io/) — Lognormal and spliced Gamma–Pareto severity tails, limited expected layer losses, and 65,536-draw Monte Carlo verification.
+- [Loss Reserving & Mack Variability Simulator](https://sinisterrob.github.io/reserving/) — Chain-Ladder ultimates, Mack (1993) standard errors, Cape Cod estimates, and cash-flow runoff projections.
+
+[Website](https://sinisterrob.github.io/) · [`reserving-kernels`](https://github.com/SinisterRob/reserving-kernels) · [`pricing-kernels`](https://github.com/SinisterRob/pricing-kernels) · [LinkedIn](https://www.linkedin.com/in/robert-jurgens-fcas-352017143/)
